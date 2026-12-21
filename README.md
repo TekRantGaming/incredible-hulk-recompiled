@@ -1,5 +1,13 @@
 # The Incredible Hulk Recompiled
 
+> [!WARNING]
+> **This project is not maintained.** TekRantGaming is not working on it and has no plans to.
+>
+> * There will be no updates, fixes, releases or support from TekRantGaming.
+> * Issues and pull requests opened here will not be worked on or merged. They may be closed without action.
+> * The team this was made for has not taken it any further, as far as we know. **The project is open for anyone
+>   to pick up and carry forward.** If you want to see it go further, fork it and make it your own.
+
 > **A head start for the community, not a release.**
 >
 > Members of the community asked TekRantGaming for help with a PC port of The Incredible Hulk. This repository is
